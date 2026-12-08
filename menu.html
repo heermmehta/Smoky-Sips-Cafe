@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<!--
+  Smoky Sips Website - Created by Heer Mehta (2026). All Rights Reserved.
+  Note for future developers: Anyone modifying this code should note that
+  this website was originally designed and built by Heer Mehta.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Heer Mehta" />
+  <title>Smoky Sips | Menu - Iced Coffees, Specialized Brews &amp; Veg Quick Bites</title>
+  <meta name="description" content="Explore the Smoky Sips 100% vegetarian digital menu in Vadodara: Iced Coffees, Specialized Coffees, and Cafe Quick Bites." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="perspective-grid" aria-hidden="true"></div>
+  <div class="ember-field" aria-hidden="true">
+    <span class="ember"></span><span class="ember"></span><span class="ember"></span>
+    <span class="ember"></span><span class="ember"></span><span class="ember"></span>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Persistent Glassmorphic Game-HUD Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Smoky Sips Home">
+        <img src="IMG_1665.PNG" alt="Smoky Sips circular logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Smoky Sips</span>
+          <span class="brand-sub">Vadodara • Late-Night Cafe</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link active">Menu</a></li>
+          <li><a href="vibe.html" class="nav-link">The Vibe</a></li>
+          <li><a href="contact.html" class="nav-link">Reserve &amp; Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="status-badge" data-status-badge>
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">IST LIVE...</span>
+        </div>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-out Mobile Navigation Drawer -->
+  <div class="mobile-drawer" data-mobile-drawer>
+    <div class="status-badge" data-status-badge>
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text">IST LIVE...</span>
+    </div>
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="menu.html" class="nav-link active">Menu</a>
+    <a href="vibe.html" class="nav-link">The Vibe</a>
+    <a href="contact.html" class="nav-link">Reserve &amp; Contact</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="hud-readout">100% VEGETARIAN • HANDCRAFTED TO ORDER</span>
+        <h1 class="section-title" style="margin-top: 12px;">The Smoky Sips Digital Menu</h1>
+        <p class="section-subtitle">
+          Hover any card for 3D focus. Every coffee and quick bite is 100% vegetarian and prepared fresh in our open kitchen.
+        </p>
+
+        <div class="notice-stack">
+          <div class="pricing-banner">
+            <div>
+              <strong style="color: var(--text-primary);">Dynamic Counter Pricing:</strong>
+              <span style="color: var(--text-secondary);"> Freshly crafted to order - Ask at the counter for current prices.</span>
+            </div>
+            <a href="https://wa.me/918320670627?text=Hey%20Smoky%20Sips!%20Could%20you%20share%20today's%20counter%20menu%20prices%3F" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Ask on WhatsApp</a>
+          </div>
+
+          <div class="delivery-notice">
+            <span>
+              <strong style="color: var(--text-primary);">Currently Dine-In Only:</strong>
+              Online delivery via Zomato/Swiggy is coming in a future scaling phase. Pull up in person or message us directly!
+            </span>
+            <a href="contact.html" class="hud-readout">Reserve a Table &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block-sm" data-menu-root>
+      <div class="container">
+        <!-- Category & Dietary Filters -->
+        <div class="menu-controls">
+          <div class="tab-row" role="tablist" aria-label="Menu Categories">
+            <button type="button" class="hud-tab active" data-cat-tab="all">All Items</button>
+            <button type="button" class="hud-tab" data-cat-tab="iced">Iced Coffees</button>
+            <button type="button" class="hud-tab" data-cat-tab="specialized">Specialized Coffees</button>
+            <button type="button" class="hud-tab" data-cat-tab="bites">Veg Quick Bites</button>
+          </div>
+
+          <div class="filter-row" role="group" aria-label="Dietary and Highlight Filters">
+            <button type="button" class="filter-pill active" data-diet-pill="all">All</button>
+            <button type="button" class="filter-pill" data-diet-pill="special">Chef's Special</button>
+            <button type="button" class="filter-pill" data-diet-pill="vegan">Vegan Option</button>
+            <button type="button" class="filter-pill" data-diet-pill="jain">Jain Option</button>
+          </div>
+        </div>
+
+        <!-- CATEGORY A: ICED COFFEES -->
+        <div class="menu-category-block" id="iced-coffees" data-cat-block="iced">
+          <h2 class="menu-category-title">
+            <span class="hud-readout">CATEGORY A</span> Iced Coffees (All 100% Vegetarian)
+          </h2>
+          <div class="menu-grid">
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg,vegan">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">1. Iced Latte</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+                <span class="diet-tag sage">Vegan Option</span>
+              </div>
+              <p class="menu-item-desc">
+                Freshly pulled double shot of espresso, chilled full-cream milk (or plant milk on request), and crystal ice cubes. Smooth, balanced, and unsweetened.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">2. Vanilla Spanish Latte</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+              </div>
+              <p class="menu-item-desc">
+                Double shot espresso, sweetened condensed milk, chilled milk, pure vanilla bean syrup, and ice cubes. Creamy, rich, and aromatic.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">3. Caramel Latte</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+              </div>
+              <p class="menu-item-desc">
+                Double espresso shot, chilled milk, velvety caramel syrup, ice cubes, finished with a light caramel drizzle.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg,vegan">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">4. Hazelnut Latte</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+                <span class="diet-tag sage">Vegan Option</span>
+              </div>
+              <p class="menu-item-desc">
+                Double shot espresso, roasted hazelnut syrup, chilled milk, and ice cubes. Nutty aroma with a smooth chocolate-coffee finish.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">5. Iced Spanish Latte</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+              </div>
+              <p class="menu-item-desc">
+                Bold double espresso poured over chilled milk, sweetened condensed milk, and ice cubes. Richer and sweeter than a classic iced latte.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg,vegan">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">6. Cinnamon Spiced Latte</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+                <span class="diet-tag sage">Vegan Option</span>
+              </div>
+              <p class="menu-item-desc">
+                Double espresso shot, chilled milk, brown sugar &amp; Ceylon cinnamon-infused syrup, ice cubes, and a dusting of ground cinnamon.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg,special">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">7. Pistachio Iced Latte</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag gold">★ Chef's Special</span>
+                <span class="diet-tag sage">100% Veg</span>
+              </div>
+              <p class="menu-item-desc">
+                Signature double shot espresso, house-blended roasted pistachio paste, chilled milk, touch of condensed milk, ice cubes, and crushed pistachio garnish.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- CATEGORY B: SPECIALIZED COFFEES -->
+        <div class="menu-category-block" id="specialized-coffees" data-cat-block="specialized">
+          <h2 class="menu-category-title">
+            <span class="hud-readout">CATEGORY B</span> Specialized Coffees (All 100% Vegetarian)
+          </h2>
+          <div class="menu-grid">
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg,vegan">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">8. Salty Canadian</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+                <span class="diet-tag sage">Vegan Option</span>
+              </div>
+              <p class="menu-item-desc">
+                Double espresso shot, pure Canadian maple syrup, chilled milk, ice cubes, and a subtle pinch of flaky sea salt to balance sweetness.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg,special">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">9. Yuen Yeung</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag gold">★ Chef's Special</span>
+                <span class="diet-tag sage">100% Veg</span>
+                <span class="caffeine-badge">⚡ HIGH CAFFEINE</span>
+              </div>
+              <p class="menu-item-desc">
+                Classic Hong Kong-style fusion combining strong brewed black tea, bold espresso/drip coffee, sweetened condensed milk, creamy milk, and ice. <span class="caffeine-subtag-inline">Certified fuel for night owls.</span>
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg,special">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">10. OG Vietnamese</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag gold">★ Chef's Special</span>
+                <span class="diet-tag sage">100% Veg</span>
+                <span class="caffeine-badge">⚡ HIGH CAFFEINE</span>
+              </div>
+              <p class="menu-item-desc">
+                Traditional dark-roast Vietnamese Robusta coffee slow-dripped using a phin filter over sweetened condensed milk and poured over ice. Strong, bold, and velvety. <span class="caffeine-subtag-inline">Best for all-nighters.</span>
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">11. Vietnamese Cold Coffee</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+              </div>
+              <p class="menu-item-desc">
+                Chilled dark-roast Vietnamese coffee shaken with sweetened condensed milk, a splash of fresh milk, and ice for a lighter, frothy texture.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">12. Salted Caramel Cold Coffee</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+              </div>
+              <p class="menu-item-desc">
+                Chilled espresso base blended with milk, creamy ice cream, caramel sauce, and a pinch of sea salt, topped with salted caramel drizzle.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- CATEGORY C: VADODARA CAFE QUICK BITES -->
+        <div class="menu-category-block" id="quick-bites" data-cat-block="bites">
+          <h2 class="menu-category-title">
+            <span class="hud-readout">CATEGORY C</span> Vadodara Cafe Quick Bites (100% Vegetarian Pairings)
+          </h2>
+          <div class="menu-grid">
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">13. Tandoori Paneer &amp; Jalapeno Panini</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+              </div>
+              <p class="menu-item-desc">
+                Grilled ciabatta/focaccia panini bread, tandoori-marinated paneer cubes, tandoori mayo, pickled jalapenos, onions, capsicum, mozzarella cheese, butter, and chaat masala.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">14. Peri-Peri Cheese Garlic Pull-Apart</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+              </div>
+              <p class="menu-item-desc">
+                Scored artisan bread loaf, salted garlic-coriander butter, mozzarella-cheddar blend, peri-peri seasoning, and red chili flakes.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg,vegan">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">15. Pesto &amp; Sun-Dried Tomato Bruschetta</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+                <span class="diet-tag sage">Vegan Option</span>
+              </div>
+              <p class="menu-item-desc">
+                Olive-oil toasted baguette slices, fresh basil pesto, chopped tomatoes, black olives, grated parmesan/feta, crushed black pepper, and oregano.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg,jain">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">16. Classic Loaded Nachos with Salsa &amp; Queso</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+                <span class="diet-tag sage">Jain Option</span>
+              </div>
+              <p class="menu-item-desc">
+                Crispy corn tortilla chips, warm cheddar cheese sauce, fresh tomato-coriander salsa (Jain preparation without onion/garlic available), black olives, jalapenos, and hung curd dip.
+              </p>
+            </article>
+
+            <article class="hud-card hud-brackets menu-item-card" data-tilt data-tilt-max="5" data-menu-item data-diets="veg">
+              <div class="menu-item-top">
+                <h3 class="menu-item-name">17. Chilli Cheese &amp; Herb Sandwich</h3>
+              </div>
+              <div class="menu-tags">
+                <span class="diet-tag sage">100% Veg</span>
+              </div>
+              <p class="menu-item-desc">
+                Fresh buttered bread, processed cheese, mozzarella, finely chopped green chilies, spring onions, garlic powder, and mixed Italian herbs.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="hud-card empty-menu-state" data-empty-menu>
+          No menu items match that exact filter combination. Try selecting <strong>All Items</strong> or <strong>All</strong>.
+        </div>
+      </div>
+    </section>
+
+    <!-- Accessible "Find Your Midnight Match" Loadout Selector -->
+    <section class="section-block-sm reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="hud-readout">MOOD &amp; BREW MATCHER</span>
+          <h2 class="section-title">Not Sure What to Order? Find Your Midnight Match</h2>
+        </div>
+
+        <div class="hud-card hud-brackets matcher-panel" data-mood-matcher>
+          <div class="mood-chips" role="tablist" aria-label="Select your midnight mood">
+            <button type="button" class="mood-chip active" data-mood="study">Late-Night Study &amp; Work</button>
+            <button type="button" class="mood-chip" data-mood="gaming">Group Hangout &amp; Video Gaming</button>
+            <button type="button" class="mood-chip" data-mood="creamy">Smooth, Sweet &amp; Creamy</button>
+            <button type="button" class="mood-chip" data-mood="bold">Bold &amp; Experimental</button>
+          </div>
+          <div class="matcher-grid" data-matcher-grid></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">&uarr; TOP</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="IMG_1665.PNG" alt="Smoky Sips logo" class="footer-logo" />
+        <div>
+          <strong style="color: var(--text-primary);">Smoky Sips</strong> &bull; Vadodara, Gujarat<br />
+          <span>6:00 PM – 2:00 AM (Wed–Mon) &bull; Tue Off &bull; Navratri up to 4:00 AM</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="vibe.html">The Vibe</a>
+        <a href="contact.html">Reserve &amp; Contact</a>
+        <a href="tel:+918320670627">+91 8320670627</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Smoky Sips. All Rights Reserved.</span>
+      <span>Created by <strong>Heer Mehta</strong></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
