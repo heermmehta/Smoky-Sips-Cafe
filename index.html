@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<!--
+  Smoky Sips Website - Created by Heer Mehta (2026). All Rights Reserved.
+  Note for future developers: Anyone modifying this code should note that
+  this website was originally designed and built by Heer Mehta.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Heer Mehta" />
+  <title>Smoky Sips | Vadodara’s Late-Night Specialty Coffee, 100% Veg Cafe &amp; Gaming Lounge</title>
+  <meta name="description" content="Smoky Sips is Vadodara’s late-night specialty coffee, 100% vegetarian cafe, indoor AC smoking lounge, and console gaming spot open 6:00 PM – 2:00 AM (Wed–Mon)." />
+  <meta property="og:title" content="Smoky Sips | Vadodara’s Midnight Coffee &amp; Gaming Lounge" />
+  <meta property="og:description" content="Handcrafted specialty coffees, 100% vegetarian cafe bites, indoor AC smoking comfort, and console gaming in Vadodara. Open 6:00 PM – 2:00 AM (Tue Off)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="IMG_4632.JPG.jpeg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["CafeOrCoffeeShop", "LocalBusiness"],
+    "name": "Smoky Sips",
+    "description": "Vadodara's late-night specialty coffee, 100% vegetarian cafe, indoor AC smoking lounge, and console gaming spot open 6:00 PM to 2:00 AM.",
+    "image": "IMG_4632.JPG.jpeg",
+    "telephone": "+91 8320670627",
+    "servesCuisine": ["Specialty Coffee", "Vegetarian Cafe Bites"],
+    "suitableForDiet": "https://schema.org/VegetarianDiet",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Vadodara",
+      "addressRegion": "Gujarat",
+      "addressCountry": "IN"
+    },
+    "openingHours": "We-Mo 18:00-02:00",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "Monday"],
+        "opens": "18:00",
+        "closes": "02:00"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="perspective-grid" aria-hidden="true"></div>
+  <div class="ember-field" aria-hidden="true">
+    <span class="ember"></span><span class="ember"></span><span class="ember"></span>
+    <span class="ember"></span><span class="ember"></span><span class="ember"></span>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Persistent Glassmorphic Game-HUD Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Smoky Sips Home">
+        <img src="IMG_1665.PNG" alt="Smoky Sips circular logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Smoky Sips</span>
+          <span class="brand-sub">Vadodara • Late-Night Cafe</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="vibe.html" class="nav-link">The Vibe</a></li>
+          <li><a href="contact.html" class="nav-link">Reserve &amp; Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="status-badge" data-status-badge>
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">IST LIVE...</span>
+        </div>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-out Mobile Navigation Drawer -->
+  <div class="mobile-drawer" data-mobile-drawer>
+    <div class="status-badge" data-status-badge>
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text">IST LIVE...</span>
+    </div>
+    <a href="index.html" class="nav-link active">Home</a>
+    <a href="menu.html" class="nav-link">Menu</a>
+    <a href="vibe.html" class="nav-link">The Vibe</a>
+    <a href="contact.html" class="nav-link">Reserve &amp; Contact</a>
+  </div>
+
+  <main>
+    <!-- 3D Parallax Hero Stage -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy-col">
+          <div class="hero-ambient" aria-hidden="true">
+            <div class="hero-ambient-glow"></div>
+            <span class="hero-smoke-plume"></span>
+            <span class="hero-smoke-plume"></span>
+            <span class="hero-smoke-plume"></span>
+          </div>
+
+          <div class="hero-emblem-row">
+            <img src="IMG_1665.PNG" alt="Smoky Sips Official Emblem" class="hero-logo-emblem" />
+            <div>
+              <span class="hud-readout">VADODARA • EST. 01 JULY 2026</span>
+              <p class="hero-tagline">SIP &bull; SMOKE &bull; CHILL &bull; REPEAT</p>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Vadodara’s Midnight <span>Coffee &amp; Gaming</span> Lounge.
+          </h1>
+
+          <p class="hero-desc">
+            Built for night-owl students, working professionals, and friend squads who want handcrafted specialty coffees, 100% vegetarian cafe bites, indoor AC smoking comfort, and console gaming until 2:00 AM.
+          </p>
+
+          <div class="hero-actions">
+            <a href="menu.html" class="btn btn-primary">Explore Full Menu</a>
+            <a href="contact.html" class="btn btn-secondary">Reserve a Table</a>
+          </div>
+        </div>
+
+        <!-- 3D Layered Parallax Hero Visual with Orbiting HUD Stat Badges -->
+        <div class="hero-stage">
+          <span class="orbit-badge top-left">OPEN TILL 2 AM</span>
+          <span class="orbit-badge mid-right">INDOOR SMOKING</span>
+          <span class="orbit-badge bottom-left">CONSOLE GAMING</span>
+
+          <div class="hero-visual-card hud-brackets" data-tilt data-tilt-max="8" tabindex="0">
+            <span class="tilt-sheen" aria-hidden="true"></span>
+            <div class="steam-layer" aria-hidden="true">
+              <span class="steam-wisp"></span>
+              <span class="steam-wisp"></span>
+              <span class="steam-wisp"></span>
+            </div>
+            <div class="hero-visual-media">
+              <img src="IMG_4632.JPG.jpeg" alt="Layered iced coffee surrounded by Smoky Sips cups on a warm wooden table" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick-Stat HUD Cards -->
+    <section class="section-block-sm reveal">
+      <div class="container">
+        <div class="stat-grid">
+          <div class="hud-card hud-brackets stat-card" data-tilt data-tilt-max="5" tabindex="0">
+            <span class="tilt-sheen" aria-hidden="true"></span>
+            <span class="stat-label">LATE-NIGHT HOURS</span>
+            <span class="stat-value">6:00 PM – 2:00 AM</span>
+            <span class="stat-note">Wed–Mon • Tue Weekly Off • Navratri till 4 AM</span>
+          </div>
+
+          <div class="hud-card hud-brackets stat-card" data-tilt data-tilt-max="5" tabindex="0">
+            <span class="tilt-sheen" aria-hidden="true"></span>
+            <span class="stat-label">LOUNGE POLICY</span>
+            <span class="stat-value">Indoor Smoking Permitted</span>
+            <span class="stat-note">Two-layer AC indoor &amp; breezy outdoor seating</span>
+          </div>
+
+          <div class="hud-card hud-brackets stat-card" data-tilt data-tilt-max="5" tabindex="0">
+            <span class="tilt-sheen" aria-hidden="true"></span>
+            <span class="stat-label">WORK &amp; PLAY</span>
+            <span class="stat-value">Wi-Fi, Plugs &amp; Consoles</span>
+            <span class="stat-note">Study/work desks + multiplayer console gaming</span>
+          </div>
+
+          <a href="contact.html#map-section" class="hud-card hud-brackets stat-card" data-tilt data-tilt-max="5">
+            <span class="tilt-sheen" aria-hidden="true"></span>
+            <span class="stat-label">LOCATION • VADODARA</span>
+            <span class="stat-value">Dine-In Stronghold</span>
+            <span class="stat-note">Pet-friendly &amp; open kitchen • Tap for Map</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef's Specials 3D Deck -->
+    <section class="section-block reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="hud-readout">CHEF'S SPECIALS</span>
+          <h2 class="section-title">Signature Pours</h2>
+          <p class="section-subtitle">
+            Crafted fresh to order - hover each card to inspect in 3D.
+          </p>
+        </div>
+
+        <div class="specials-grid">
+          <article class="hud-card hud-brackets special-card" data-tilt data-tilt-max="7" tabindex="0">
+            <span class="tilt-sheen" aria-hidden="true"></span>
+            <div class="special-media">
+              <img src="IMG_4665.JPG.jpeg" alt="OG Vietnamese phin-dripped iced coffee" />
+            </div>
+            <div class="special-body">
+              <div class="special-badges">
+                <span class="diet-tag gold">★ Chef's Special</span>
+                <span class="caffeine-badge">⚡ HIGH CAFFEINE</span>
+              </div>
+              <h3 class="special-title">OG Vietnamese</h3>
+              <span class="caffeine-subtag">Best for all-nighters</span>
+              <p class="special-desc">
+                Traditional dark-roast Vietnamese Robusta coffee slow-dripped using a phin filter over sweetened condensed milk and poured over ice.
+              </p>
+              <a href="menu.html#specialized-coffees" class="btn btn-secondary btn-sm">View on Menu</a>
+            </div>
+          </article>
+
+          <article class="hud-card hud-brackets special-card" data-tilt data-tilt-max="7" tabindex="0">
+            <span class="tilt-sheen" aria-hidden="true"></span>
+            <div class="special-media">
+              <img src="IMG_4677.JPG.jpeg" alt="Pistachio Iced Latte with roasted pistachio garnish" />
+            </div>
+            <div class="special-body">
+              <div class="special-badges">
+                <span class="diet-tag gold">★ Chef's Special</span>
+              </div>
+              <h3 class="special-title">Pistachio Iced Latte</h3>
+              <p class="special-desc">
+                Signature double shot espresso, house-blended roasted pistachio paste, chilled milk, touch of condensed milk, and crushed pistachio garnish.
+              </p>
+              <a href="menu.html#iced-coffees" class="btn btn-secondary btn-sm">View on Menu</a>
+            </div>
+          </article>
+
+          <article class="hud-card hud-brackets special-card" data-tilt data-tilt-max="7" tabindex="0">
+            <span class="tilt-sheen" aria-hidden="true"></span>
+            <div class="special-media">
+              <img src="IMG_4637.JPG.jpeg" alt="Yuen Yeung Hong Kong style coffee and tea fusion" />
+            </div>
+            <div class="special-body">
+              <div class="special-badges">
+                <span class="diet-tag gold">★ Chef's Special</span>
+                <span class="caffeine-badge">⚡ HIGH CAFFEINE</span>
+              </div>
+              <h3 class="special-title">Yuen Yeung</h3>
+              <span class="caffeine-subtag">Certified fuel for night owls</span>
+              <p class="special-desc">
+                Classic Hong Kong-style fusion combining strong brewed black tea, bold espresso/drip coffee, sweetened condensed milk, creamy milk, and ice.
+              </p>
+              <a href="menu.html#specialized-coffees" class="btn btn-secondary btn-sm">View on Menu</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ambient Video Teaser -->
+    <section class="section-block-sm reveal">
+      <div class="container">
+        <div class="hud-card hud-brackets teaser-panel">
+          <div class="teaser-video-wrap">
+            <img src="IMG_4630.JPG.jpeg" alt="Barista setup with coffee beans, frother, and espresso bar at Smoky Sips" />
+          </div>
+          <div>
+            <span class="hud-readout">THE VIBE &amp; ORIGIN</span>
+            <h2 class="section-title" style="margin-top: 12px;">Built for Vadodara After Midnight</h2>
+            <p class="section-subtitle" style="margin-top: 10px; margin-bottom: 22px;">
+              Launched on 1 July 2026 by Het Piyush Patel, Smoky Sips brings together indoor AC smoking, outdoor seating, open-kitchen hygiene, console gaming, and late-night study/work comfort.
+            </p>
+            <a href="vibe.html" class="btn btn-primary">Explore The Vibe</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Quotes / Google Reviews Strip -->
+    <section class="section-block reveal" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="reviews-header-row">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="hud-readout">GOOGLE REVIEWS • 4.9 ★</span>
+            <h2 class="section-title" id="reviews-heading">Testimonials</h2>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Smoky+Sips+Vadodara"
+            target="_blank"
+            rel="noopener"
+            class="google-reviews-badge"
+            aria-label="View Smoky Sips on Google Reviews"
+          >
+            <span class="google-g-dot" aria-hidden="true">G</span>
+            <span>
+              <strong>4.9 ★ Google Reviews</strong>
+              <small>Read &amp; leave a review &rarr;</small>
+            </span>
+          </a>
+        </div>
+
+        <div class="reviews-carousel" data-reviews-carousel>
+          <div class="testimonials-cluster" data-reviews-track title="Hover or tap to align reviews">
+            <article class="hud-card hud-brackets review-card" tabindex="0">
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-source">Google Review</span>
+              </div>
+              <blockquote class="review-quote">
+                “Amazing cafe ; loved the coffee and the ambiance. Lovely owner. Highly recommend !”
+              </blockquote>
+              <div class="review-author">
+                <strong>Janvi Patel</strong>
+                <span>2 weeks ago</span>
+              </div>
+            </article>
+
+            <article class="hud-card hud-brackets review-card" tabindex="0">
+              <div class="review-top">
+                <span class="review-stars" aria-label="4 out of 5 stars">★★★★☆</span>
+                <span class="review-source">Google Review</span>
+              </div>
+              <blockquote class="review-quote">
+                “Had a great experience at Smokey Sips! The cafe has a nice ambience, a welcoming vibe, and is a good place to chill with friends. A perfect spot for casual hangouts and spending quality time. Definitely worth visiting! ❤️”
+              </blockquote>
+              <div class="review-author">
+                <strong>Vaibhav Jaiswal</strong>
+                <span>2 weeks ago</span>
+              </div>
+            </article>
+
+            <article class="hud-card hud-brackets review-card" tabindex="0">
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-source">Google Review</span>
+              </div>
+              <blockquote class="review-quote">
+                “It’s a great place to be, it has a very aesthetically pleasing ambience and the service is good. The nature of the owner is also very good and welcoming. Must visit and must try their coffees.”
+              </blockquote>
+              <div class="review-author">
+                <strong>Baiju Goswami</strong>
+                <span>2 weeks ago</span>
+              </div>
+            </article>
+
+            <article class="hud-card hud-brackets review-card is-hidden" tabindex="0">
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-source">Google Review</span>
+              </div>
+              <blockquote class="review-quote">
+                “The owner was very considerate and the food was really delicious, making our experience very smooth”
+              </blockquote>
+              <div class="review-author">
+                <strong>Kavya Thaker</strong>
+                <span>a month ago</span>
+              </div>
+            </article>
+
+            <article class="hud-card hud-brackets review-card is-hidden" tabindex="0">
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-source">Google Review</span>
+              </div>
+              <blockquote class="review-quote">
+                “The food was really yummy and the ambience was veryy cozy and it was the perfect hangout spot.”
+              </blockquote>
+              <div class="review-author">
+                <strong>Devpriya Gundaniya</strong>
+                <span>a month ago</span>
+              </div>
+            </article>
+
+            <article class="hud-card hud-brackets review-card is-hidden" tabindex="0">
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-source">Google Review</span>
+              </div>
+              <blockquote class="review-quote">
+                “10/10 place! Great coffee, great vibe ☕”
+              </blockquote>
+              <div class="review-author">
+                <strong>Aniket Tiwari</strong>
+                <span>2 weeks ago</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="reviews-controls">
+            <button type="button" class="reviews-nav-btn" data-reviews-prev aria-label="Previous review">&larr;</button>
+            <div class="reviews-dots" data-reviews-dots aria-label="Review slide indicators"></div>
+            <button type="button" class="reviews-nav-btn" data-reviews-next aria-label="Next review">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">&uarr; TOP</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="IMG_1665.PNG" alt="Smoky Sips logo" class="footer-logo" />
+        <div>
+          <strong style="color: var(--text-primary);">Smoky Sips</strong> &bull; Vadodara, Gujarat<br />
+          <span>6:00 PM – 2:00 AM (Wed–Mon) &bull; Tue Off &bull; Navratri up to 4:00 AM</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="vibe.html">The Vibe</a>
+        <a href="contact.html">Reserve &amp; Contact</a>
+        <a href="tel:+918320670627">+91 8320670627</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Smoky Sips. All Rights Reserved.</span>
+      <span>Created by <strong>Heer Mehta</strong></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
