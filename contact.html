@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<!--
+  Smoky Sips Website - Created by Heer Mehta (2026). All Rights Reserved.
+  Note for future developers: Anyone modifying this code should note that
+  this website was originally designed and built by Heer Mehta.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Heer Mehta" />
+  <title>Smoky Sips | Reserve &amp; Contact - Table Booking, Hours &amp; Vadodara Map</title>
+  <meta name="description" content="Reserve your table at Smoky Sips Vadodara: Indoor AC Smoking Lounge, Outdoor Seating, or Console Gaming Zone. Open 6 PM to 2 AM (Tue Off), +91 8320670627." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="perspective-grid" aria-hidden="true"></div>
+  <div class="ember-field" aria-hidden="true">
+    <span class="ember"></span><span class="ember"></span><span class="ember"></span>
+    <span class="ember"></span><span class="ember"></span><span class="ember"></span>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Persistent Glassmorphic Game-HUD Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Smoky Sips Home">
+        <img src="IMG_1665.PNG" alt="Smoky Sips circular logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Smoky Sips</span>
+          <span class="brand-sub">Vadodara • Late-Night Cafe</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="vibe.html" class="nav-link">The Vibe</a></li>
+          <li><a href="contact.html" class="nav-link active">Reserve &amp; Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="status-badge" data-status-badge>
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">IST LIVE...</span>
+        </div>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-out Mobile Navigation Drawer -->
+  <div class="mobile-drawer" data-mobile-drawer>
+    <div class="status-badge" data-status-badge>
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text">IST LIVE...</span>
+    </div>
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="menu.html" class="nav-link">Menu</a>
+    <a href="vibe.html" class="nav-link">The Vibe</a>
+    <a href="contact.html" class="nav-link active">Reserve &amp; Contact</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="hud-readout">RESERVATIONS &amp; LOCATION</span>
+        <h1 class="section-title" style="margin-top: 12px;">Reserve Your Table &amp; Contact Us</h1>
+        <p class="section-subtitle">
+          Lock in your spot in the Indoor AC Smoking Lounge, Outdoor Seating, or Console Gaming Zone, then sync your booking pass to WhatsApp in one click.
+        </p>
+
+        <div class="delivery-notice" style="margin-top: 20px;">
+          <span>
+            <strong style="color: var(--text-primary);">Currently Dine-In Only:</strong>
+            Zomato/Swiggy delivery is coming in a future scaling phase - reserve a table or walk in between 6:00 PM and 2:00 AM!
+          </span>
+          <a href="menu.html" class="hud-readout">View Menu &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block-sm reveal">
+      <div class="container contact-grid">
+        <!-- Interactive Table / Gaming / Event Booking Console -->
+        <div class="hud-card hud-brackets quest-form-panel">
+          <span class="hud-readout" style="margin-bottom: 16px;">TABLE RESERVATION FORM</span>
+          <form data-quest-form novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="quest-name" class="form-label">Full Name</label>
+                <input id="quest-name" type="text" class="form-control" placeholder="Your full name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="quest-phone" class="form-label">WhatsApp / Phone Number</label>
+                <input id="quest-phone" type="tel" class="form-control" placeholder="+91 98XXXXXXXX" required />
+              </div>
+
+              <div class="form-group">
+                <label for="quest-date" class="form-label">Preferred Date</label>
+                <input id="quest-date" type="date" class="form-control" required />
+              </div>
+
+              <div class="form-group">
+                <label for="quest-time" class="form-label">Time Slot (6:00 PM – 2:00 AM)</label>
+                <select id="quest-time" class="form-control" required>
+                  <option value="6:00 PM – 7:30 PM">6:00 PM – 7:30 PM</option>
+                  <option value="7:30 PM – 9:00 PM">7:30 PM – 9:00 PM</option>
+                  <option value="9:00 PM – 10:30 PM" selected>9:00 PM – 10:30 PM</option>
+                  <option value="10:30 PM – 12:00 AM">10:30 PM – 12:00 AM</option>
+                  <option value="12:00 AM – 2:00 AM">12:00 AM – 2:00 AM</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="quest-party" class="form-label">Number of Guests</label>
+                <input id="quest-party" type="number" min="1" max="30" value="4" class="form-control" required />
+              </div>
+
+              <div class="form-group">
+                <label for="quest-zone" class="form-label">Seating Zone</label>
+                <select id="quest-zone" class="form-control">
+                  <option value="Indoor AC Smoking Lounge">Indoor AC Smoking Lounge</option>
+                  <option value="Outdoor Seating">Outdoor Seating</option>
+                  <option value="Console Gaming Zone">Console Gaming Zone</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="quest-occasion" class="form-label">Occasion</label>
+                <select id="quest-occasion" class="form-control">
+                  <option value="Casual Hangout">Casual Hangout</option>
+                  <option value="Late-Night Study-Work">Late-Night Study-Work</option>
+                  <option value="Birthday or Group Celebration">Birthday or Group Celebration</option>
+                  <option value="Screening">Screening</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="quest-notes" class="form-label">Special Notes</label>
+                <textarea id="quest-notes" rows="3" class="form-control" placeholder="Table near power plugs, Jain nachos prep, console game preference, or event details..."></textarea>
+              </div>
+            </div>
+
+            <p class="form-error" data-form-error role="alert"></p>
+
+            <div style="margin-top: 20px;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Generate Booking Pass</button>
+            </div>
+          </form>
+
+          <!-- Instant On-Screen Booking Pass Confirmation Card -->
+          <div class="quest-pass" data-quest-pass aria-live="polite">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+              <span class="hud-readout">BOOKING PASS CONFIRMED</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--radar-live);">READY FOR WHATSAPP</span>
+            </div>
+            <div class="quest-pass-details" data-pass-details></div>
+            <a href="https://wa.me/918320670627" target="_blank" rel="noopener" class="btn btn-primary" data-whatsapp-link>
+              Send Directly on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Direct Call/WhatsApp, Live Hours Schedule & Google Maps -->
+        <div class="comms-stack">
+          <div class="hud-card hud-brackets comms-card">
+            <span class="hud-readout" style="align-self: flex-start;">DIRECT CALL &amp; WHATSAPP</span>
+            <h2 class="amenity-title">Smoky Sips - Vadodara</h2>
+            <p class="amenity-desc">
+              Founded by Het Piyush Patel. Call or message us directly for table availability, console gaming slots, or counter menu inquiries.
+            </p>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a href="tel:+918320670627" class="btn btn-primary btn-sm">Call +91 8320670627</a>
+              <a href="https://wa.me/918320670627" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">WhatsApp Us</a>
+            </div>
+
+            <ul class="hours-list" aria-label="Live Hours Schedule">
+              <li><span>Wednesday – Monday</span><strong>6:00 PM – 2:00 AM</strong></li>
+              <li class="highlight-off"><span>Tuesday</span><strong>Weekly Off</strong></li>
+              <li class="highlight-navratri"><span>Navratri Festival</span><strong>Extended up to 4:00 AM</strong></li>
+            </ul>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a href="https://www.google.com/maps/search/?api=1&query=Smoky+Sips+Vadodara" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Google Maps</a>
+              <a href="https://share.google/rPXIpvkJdBj6mqAlr" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Google Reviews &amp; Profile</a>
+            </div>
+          </div>
+
+          <div id="map-section" class="hud-card hud-brackets comms-card">
+            <span class="hud-readout" style="align-self: flex-start;">VADODARA LOCATION MAP</span>
+            <div class="map-frame-wrap">
+              <iframe
+                title="Smoky Sips Vadodara Location Map"
+                src="https://www.google.com/maps?q=Smoky+Sips+Vadodara+Gujarat&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">&uarr; TOP</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="IMG_1665.PNG" alt="Smoky Sips logo" class="footer-logo" />
+        <div>
+          <strong style="color: var(--text-primary);">Smoky Sips</strong> &bull; Vadodara, Gujarat<br />
+          <span>6:00 PM – 2:00 AM (Wed–Mon) &bull; Tue Off &bull; Navratri up to 4:00 AM</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="vibe.html">The Vibe</a>
+        <a href="contact.html">Reserve &amp; Contact</a>
+        <a href="tel:+918320670627">+91 8320670627</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Smoky Sips. All Rights Reserved.</span>
+      <span>Created by <strong>Heer Mehta</strong></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
